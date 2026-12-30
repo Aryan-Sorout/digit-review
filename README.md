@@ -1,5 +1,7 @@
 # When should a digit go to human review?
 
+[AI & analytics portfolio](https://github.com/Aryan-Sorout/Projects) · Machine learning · Selective classification
+
 The SVM correctly classified 98.22% of test images, versus 96.89% for logistic regression. A cutoff of 0.64 sent 18 images to review and left two errors among 432 accepted images.
 
 ![Analysis results](report.png)
